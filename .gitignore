@@ -25,6 +25,8 @@
 /build-*/
 /out/
 /.cache/
+/bin/Linux/*
+!/bin/Linux/readme.txt
 
 # CMake
 CMakeCache.txt
